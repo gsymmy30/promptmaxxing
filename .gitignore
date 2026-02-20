@@ -1,0 +1,5 @@
+.env
+q_table.json
+results.json
+__pycache__/
+*.pyc
